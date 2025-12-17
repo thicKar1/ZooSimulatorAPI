@@ -1,0 +1,6 @@
+@ZooSimulatorApi_HostAddress = http://localhost:5211
+
+GET {{ZooSimulatorApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
